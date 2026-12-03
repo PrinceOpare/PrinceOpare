@@ -2,7 +2,7 @@
 
 
 
-\### Aspiring Data Analyst | Microsoft Excel | Statistics | Supply Chain
+\*\*Aspiring Data Analyst | Microsoft Excel | Statistics | Supply Chain\*\*
 
 
 
@@ -18,7 +18,7 @@ My current focus is strengthening my data analytics capabilities, building pract
 
 
 
-\## 🎯 Current Learning Focus
+\*\*🎯 CURRENT LEARNING FOCUS\*\*
 
 
 
@@ -32,11 +32,11 @@ My current focus is strengthening my data analytics capabilities, building pract
 
 
 
-\## 🛠️ Skills and Technologies
+\*\*🛠️ SKILLS AND TECHNOLOGIES\*\*
 
 
 
-\*\*Currently Working With\*\*
+\*Currently Working With\*
 
 \- Microsoft Excel
 
@@ -46,7 +46,7 @@ My current focus is strengthening my data analytics capabilities, building pract
 
 
 
-\*\*Currently Learning\*\*
+\*Currently Learning\*
 
 \- SQL / MySQL
 
@@ -54,7 +54,7 @@ My current focus is strengthening my data analytics capabilities, building pract
 
 
 
-\*\*Planned Learning\*\*
+\*Planned Learning\*
 
 \- Power BI and DAX
 
@@ -66,11 +66,11 @@ My current focus is strengthening my data analytics capabilities, building pract
 
 
 
-\## 🚀 Featured Project
+\*\*🚀 FEATURED PROJECT\*\*
 
 
 
-\### \[CampusPlug — Campus Marketplace](https://github.com/PrinceOpare/campusplug-portfolio)
+\*\*\[CampusPlug — Campus Marketplace](https://github.com/PrinceOpare/campusplug-portfolio)\*\*
 
 
 
@@ -94,7 +94,7 @@ I lead the product vision, problem definition, feature prioritisation, testing a
 
 
 
-\## 🎓 Education
+\*\*🎓 EDUCATION\*\*
 
 
 
@@ -104,7 +104,7 @@ I lead the product vision, problem definition, feature prioritisation, testing a
 
 
 
-\## 📚 Professional Development
+\*\*📚 PROFESSIONAL DEVELOPMENT\*\*
 
 
 
@@ -116,7 +116,7 @@ I lead the product vision, problem definition, feature prioritisation, testing a
 
 
 
-\## 🔍 Areas of Interest
+\*\*🔍 AREAS OF INTEREST\*\*
 
 
 
@@ -124,7 +124,7 @@ Data Analytics · Business Intelligence · Statistics · Supply Chain Analytics 
 
 
 
-\## 🤝 Let's Connect
+\*\*🤝 LET'S CONNECT\*\*
 
 
 
