@@ -1,8 +1,8 @@
-\# Hi, I'm Prince Opare 👋
+Hi, I'm Prince Opare 
 
 
 
-\### Emerging Data \& AI Professional | Statistics | Business Intelligence | Supply Chain
+Emerging Data \& AI Professional | Statistics | Business Intelligence | Supply Chain
 
 
 
@@ -18,7 +18,7 @@ I am currently building my capabilities in data analytics, business intelligence
 
 
 
-\## 🎯 Current Learning Focus
+Current Learning Focus
 
 
 
@@ -36,11 +36,11 @@ I am currently building my capabilities in data analytics, business intelligence
 
 
 
-\## 🛠️ Tools \& Technologies
+Tools \& Technologies
 
 
 
-\*\*Working with / Practising\*\*
+Working with / Practising\*\*
 
 \- Microsoft Excel
 
@@ -52,7 +52,7 @@ I am currently building my capabilities in data analytics, business intelligence
 
 
 
-\*\*Currently Learning\*\*
+Currently Learning\*\*
 
 \- Python
 
@@ -64,11 +64,11 @@ I am currently building my capabilities in data analytics, business intelligence
 
 
 
-\## 🚀 Featured Project
+Featured Project
 
 
 
-\### \[CampusPlug – Campus Marketplace](https://github.com/PrinceOpare/campusplug-portfolio)
+\[CampusPlug – Campus Marketplace](https://github.com/PrinceOpare/campusplug-portfolio)
 
 
 
@@ -76,7 +76,7 @@ An AI-assisted campus marketplace concept initially designed for students at the
 
 
 
-\*\*My role:\*\* Founder and Product Lead.
+My role: Founder and Product Lead.
 
 
 
@@ -84,7 +84,7 @@ I lead the product direction, problem definition, feature prioritisation and ite
 
 
 
-\*\*Status:\*\* Prototype in development.
+Status: Prototype in development.
 
 
 
@@ -92,7 +92,7 @@ I lead the product direction, problem definition, feature prioritisation and ite
 
 
 
-\## 🎓 Education \& Professional Development
+Education \& Professional Development
 
 
 
@@ -108,7 +108,7 @@ I lead the product direction, problem definition, feature prioritisation and ite
 
 
 
-\## 💡 Areas of Interest
+Areas of Interest
 
 
 
@@ -116,7 +116,7 @@ Data Analytics · Data Science · Business Intelligence · Supply Chain Analytic
 
 
 
-\## 🤝 Let's Connect
+Let's Connect
 
 
 
