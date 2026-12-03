@@ -1,74 +1,76 @@
-Hi, I'm Prince Opare 
+\# Hi, I'm Prince Opare 👋
 
 
 
-Emerging Data \& AI Professional | Statistics | Business Intelligence | Supply Chain
+\### Aspiring Data Analyst | Microsoft Excel | Statistics | Supply Chain
 
 
 
-I am an emerging data and AI professional with an academic background in Statistics and Procurement \& Supply Chain Management.
+I am an emerging data professional with an academic background in Statistics and ongoing studies in Procurement and Supply Chain Management.
 
 
 
-My interest lies in using data, technology and artificial intelligence to understand business problems, improve operations and develop practical solutions.
+I am interested in using data, technology and analytical thinking to understand business problems, improve decision-making and develop practical solutions.
 
 
 
-I am currently building my capabilities in data analytics, business intelligence, database management, cloud computing and applied AI.
+My current focus is strengthening my data analytics capabilities, building practical projects and developing a strong foundation in database management and business intelligence.
 
 
 
-Current Learning Focus
+\## 🎯 Current Learning Focus
 
 
 
-\- SQL and database management
+\- SQL and Database Management
 
-\- Python for data analysis and automation
+\- Data Analysis and Business Intelligence
 
-\- Power BI and business intelligence
+\- Practical Business and Supply Chain Analytics
 
-\- Cloud computing with Microsoft Azure
-
-\- Applied AI and intelligent automation
-
-\- Git and GitHub
+\- Git and GitHub for project management and collaboration
 
 
 
-Tools \& Technologies
+\## 🛠️ Skills and Technologies
 
 
 
-Working with / Practising\*\*
+\*\*Currently Working With\*\*
 
 \- Microsoft Excel
 
-\- SQL / MySQL
-
-\- Git and GitHub
+\- Data organisation and analysis
 
 \- WordPress
 
 
 
-Currently Learning\*\*
+\*\*Currently Learning\*\*
 
-\- Python
+\- SQL / MySQL
 
-\- Power BI / DAX
-
-\- Microsoft Azure
-
-\- AI engineering and automation
+\- Database Management
 
 
 
-Featured Project
+\*\*Planned Learning\*\*
+
+\- Power BI and DAX
+
+\- Python for Data Analysis
+
+\- Microsoft Azure and Cloud Computing
+
+\- Applied AI and Automation
 
 
 
-\[CampusPlug – Campus Marketplace](https://github.com/PrinceOpare/campusplug-portfolio)
+\## 🚀 Featured Project
+
+
+
+\### \[CampusPlug — Campus Marketplace](https://github.com/PrinceOpare/campusplug-portfolio)
 
 
 
@@ -76,49 +78,59 @@ An AI-assisted campus marketplace concept initially designed for students at the
 
 
 
-My role: Founder and Product Lead.
+\*\*My Role:\*\* Founder and Product Lead.
 
 
 
-I lead the product direction, problem definition, feature prioritisation and iterative development, using AI tools to support implementation, technical exploration and problem-solving.
+I lead the product vision, problem definition, feature prioritisation, testing and iterative development, working with ChatGPT as an AI software development partner.
 
 
 
-Status: Prototype in development.
+\*\*Status:\*\* Working prototype in development.
 
 
 
-\[Explore the CampusPlug case study](https://github.com/PrinceOpare/campusplug-portfolio)
+\[Explore the CampusPlug Product Case Study](https://github.com/PrinceOpare/campusplug-portfolio/blob/main/CASE-STUDY.md)
 
 
 
-Education \& Professional Development
+\## 🎓 Education
 
 
 
-\- BSc Procurement and Supply Chain Management – University for Development Studies
+\- \*\*BSc Procurement and Supply Chain Management\*\* — University for Development Studies (UDS) \*(In Progress)\*
 
-\- HND Statistics – Koforidua Technical University
-
-\- ALX Data Science Programme
-
-\- ALX Virtual Assistant Programme
-
-\- ALX Professional Foundations
+\- \*\*HND Statistics\*\* — Koforidua Technical University \*(2015–2018)\*
 
 
 
-Areas of Interest
+\## 📚 Professional Development
 
 
 
-Data Analytics · Data Science · Business Intelligence · Supply Chain Analytics · Data Engineering · Cloud Computing · Applied AI · Business Automation
+\- ALX Data Science Programme \*(Ongoing)\*
+
+\- ALX Virtual Assistant Programme \*(Completed)\*
+
+\- ALX Professional Foundations \*(Completed)\*
 
 
 
-Let's Connect
+\## 🔍 Areas of Interest
 
 
 
-I am interested in internships, entry-level opportunities, collaborations and practical projects involving data, AI, business intelligence and technology-driven problem-solving.
+Data Analytics · Business Intelligence · Statistics · Supply Chain Analytics · Data Science · Database Management · Cloud Computing · Applied AI
+
+
+
+\## 🤝 Let's Connect
+
+
+
+I am interested in data analytics internships, entry-level opportunities, professional collaborations and practical projects where I can apply analytical thinking to real-world business problems.
+
+
+
+I believe in continuous learning, practical experience and building solutions that create measurable value.
 
